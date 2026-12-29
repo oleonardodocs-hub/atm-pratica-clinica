@@ -1,0 +1,19 @@
+{
+  "name": "ATM en la Práctica Clínica",
+  "short_name": "ATM Clínica",
+  "description": "101 protocolos de rehabilitación para los trastornos temporomandibulares.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d1b3e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
